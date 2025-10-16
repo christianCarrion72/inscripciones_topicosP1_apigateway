@@ -10,9 +10,9 @@ export class ProxyService {
     ){}
 
     private routes = {
-        api: process.env.API_SERVICE,
-        users: process.env.USERS_SERVICE,
-        courses: process.env.COURSES_SERVICE,
+        api: process.env.INSCRIPCION_SERVICE,
+        api2: process.env.PLANESTUDIO_SERVICE,
+        api3: process.env.HORARIO_SERVICE,
     };
 
     async forwardRequest(
